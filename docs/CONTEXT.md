@@ -415,6 +415,19 @@ mood −2 → +2 ≈ 65–74 → 86–93 %; ground/weather < 1.5 pp; Neo −5 pp
   (replaced by nothing −0.08 [−0.13, −0.02]) → net +0.01 [−0.05, 0.07]. Neo HP-out rises (base 1.47 %, swap 1.65 %,
   on top 1.93 %). Verdict: not worth it.
 
+- X10 (extra) what if the inherited-unique limit were 6 instead of 3 (applied in this test only; buildgen still 3).
+  Part 1 (`data/loh/results/v4/X10/part1_*`, 10,000 races each, seeds 203M, real vs no-effect clone on Neo's X5 build):
+  held Into High Gear! +0.38, Condor's Fury +0.34, Moving Past +0.26 (team pp, all CI > 0); not held Triumphant Pulse
+  +0.18, Barcarole +0.16, OMG! +0.09, Red Shift +0.05, Operation Cacao / Bring on the Banquet! / Angling and Scheming
+  0.00 (fire 4 % / 17 % / 0.2 %). Part 2 (`part2/`, scripts `loh_v4_x10_neo_kit6.py`): Neo kit search with up to 6
+  inherited (1,438 legal kits, 313 with > 3 inherited; 12 of those forced through every round); final round and
+  validation (17,500 unseen races, seeds 205M): current X5 build 96.89 % is not beaten — best kit −0.01 [−0.21, 0.19]
+  (2 inherited: −Moving Past −Nimble Navigator −Slick Surge −Playtime's Over +Break the Mold +Late Surger Corners ◎
+  +Late Surger Straightaways ○ +With All My Soul, ESP 4590; Neo HP-out 1.13 % vs 1.64 %), best 4-inherited kit
+  (+Triumphant Pulse) −0.37 [−0.58, −0.17]. Verdict: raising the limit does not help Neo; her current three are
+  the three best inherited uniques. The tied 2-inherited kit is a free no-Nimble-Navigator option:
+  `data/loh/my_team_v4_neo_no_nn_alt.json`.
+
 ## 5. Open questions / leads
 - Kitasan RS + Mad Dash at 1200 stamina vs the final team (dropped early in v3 search). v4 A4: Kitasan has
   no drain set that meets the floor up to 1350 stamina.
@@ -428,7 +441,7 @@ mood −2 → +2 ≈ 65–74 → 86–93 %; ground/weather < 1.5 pp; Neo −5 pp
 | Rules (machine-readable) | `data/loh/rules.json` (`v3`, `v4` blocks) |
 | Skill pool | `data/loh/skill_pool.json/.csv` ← `scripts/loh_skill_pool.py` |
 | Skill fixes (in-game verified) | `data/loh/skill_overrides.json` (applied by `catalog.skill_table()`), specs in `data/loh/skill_specs.json` |
-| Teams | `data/loh/my_team_v3_base.json`, `my_team_v3_champion.json`, `my_team_v4_base.json`, `my_team_v4_champion.json`, `my_team_v4_neo_no_isw*.json`, `cn_team.json`, `jp_team.json` |
+| Teams | `data/loh/my_team_v3_base.json`, `my_team_v3_champion.json`, `my_team_v4_base.json`, `my_team_v4_champion.json`, `my_team_v4_neo_no_isw*.json`, `my_team_v4_neo_no_nn_alt.json`, `cn_team.json`, `jp_team.json` |
 | Mock builds | `data/loh/mocks.json` |
 | Archived small run outputs | `data/loh/archive/<run>/` (runs/ itself is git-ignored) |
 | Curated results | `data/loh/results/` |

@@ -5,6 +5,12 @@ Each entry names the step from `docs/MASTER_PROMPT.md` it belongs to (v4 onward)
 
 ## v4 — new rules, weaker mocks, full re-run (track A done; engine 2 pending)
 
+### 2026-11-28 — X10 inherited-unique limit 6 (what-if)
+- Part 1 `scripts/loh_v4_x10_neo_uniques.py 10000` + `loh_v4_x10_analyze.py`: clean value of every inherited unique on
+  Neo. Part 2 `scripts/loh_v4_x10_neo_kit6.py`: kit search with up to 6 inherited. → `data/loh/results/v4/X10/`.
+- No gain from the higher limit (best 4-inherited kit −0.37 team top-3); current build stays best. A tied kit without
+  Nimble Navigator saved as `data/loh/my_team_v4_neo_no_nn_alt.json`.
+
 ### 2026-11-28 — X9 OMG! The Final Sprint! (inherited) on Neo
 - `scripts/loh_v4_x9_neo_omg.py 17500`, `loh_v4_x9_analyze.py` → `data/loh/results/v4/X9/`. +0.08 team top-3 on top
   (clean), net +0.01 as a swap for Moving Past; its lane part adds no value and doubles position losses.
