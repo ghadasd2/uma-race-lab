@@ -8,7 +8,7 @@ Stages (reference 'base' = current X5 build):
     diversity cap; the best kits that stay within 3 inherited are carried through every round (to isolate the limit);
     halving 2,000 -> 6,000 -> 17,500 races (seeds 204.0M / 204.1M / 204.2M)
   2 stats: winning kit x cost-neutral stat moves, 9,000 races (204.4M)
-  3 validation: 17,500 unseen races (205M): current build, best kit with <= 6 inherited, best kit with <= 3 inherited
+  3 validation: 17,500 unseen races (205M): current build, best overall, best with <= 3 inherited, best with 4+ inherited
 Usage: loh_v4_x10_neo_kit6.py VALUES_JSON [RUN_DIR] [K]"""
 import copy, itertools, json, os, sys, time
 from pathlib import Path
@@ -137,7 +137,8 @@ if not f1.exists():
         if len(chosen) == K:
             break
     le3 = [k for k, _ in ranked if ninh(k) <= 3 and k not in chosen][:8]
-    chosen += le3
+    gt3 = [k for k, _ in ranked if ninh(k) > 3 and k not in chosen + le3][:12]     # the limit's whole point
+    chosen += le3 + gt3
     teams = {"base": champ}; meta = {}
     for k in chosen:
         nm = name_of(k); teams[nm] = team_with(k)
@@ -157,13 +158,15 @@ if not f1.exists():
         lenient = s[(s["hp2%"] <= 2.5) & (s.variant != "base")]
         nxt = list(lenient.variant[:top])
         best_le3 = lenient[lenient.inherited <= 3].variant[:2].tolist()
-        keep = ["base"] + nxt + [v for v in best_le3 if v not in nxt]
+        best_gt3 = lenient[lenient.inherited > 3].variant[:3].tolist()
+        keep = ["base"] + nxt + [v for v in best_le3 + best_gt3 if v not in nxt]
     s.to_csv(f1, index=False)
 s1 = pd.read_csv(f1); meta = json.load(open(out / "stage1_kits.json"))
 ok = s1[(s1.variant != "base") & (s1["hp2%"] <= 100 * mock.HP_FLOOR)]
 win = ok.iloc[0].variant
 win3 = ok[ok.inherited <= 3].iloc[0].variant if (ok.inherited <= 3).any() else None
-log("stage 1 winner:", win, f"({meta[win]['inherited']} inherited) | best with <= 3 inherited:", win3)
+win4 = ok[ok.inherited > 3].iloc[0].variant if (ok.inherited > 3).any() else None
+log("stage 1 winner:", win, f"({meta[win]['inherited']} inherited) | best with <= 3 inherited:", win3, "| best with 4+:", win4)
 
 f2 = out / "stage2.csv"
 if not f2.exists():
@@ -193,20 +196,27 @@ log("final stats:", final_stats)
 
 f3 = out / "stage3.csv"
 if not f3.exists():
-    teams = {"base": champ, "best, up to 6 inherited": team_with(meta[win]["skills"], final_stats)}
+    teams = {"base": champ, "best overall": team_with(meta[win]["skills"], final_stats)}
     if win3 and win3 != win:
         teams["best, up to 3 inherited"] = team_with(meta[win3]["skills"], final_stats)
+    if win4 and win4 != win:
+        teams["best, 4+ inherited"] = team_with(meta[win4]["skills"], final_stats)
     t0 = time.time()
     df, s = evaluate(teams, list(range(205_000_000, 205_000_000 + sz(17500))))
     df.to_csv(out / "stage3_races.csv.gz", index=False); s.to_csv(f3, index=False)
     log(f"stage 3 validation: {len(teams)} x 17500 races {time.time() - t0:.0f}s")
     log(s[["variant", "top3", "d_top3", "d_top3_lo", "d_top3_hi", "points", "neo_top3", "d_neo", "d_neo_lo", "hp0%", "hp1%", "hp2%", "neo_hp_ub%"]].round(2).to_string(index=False))
     w = df.pivot(index="seed", columns="variant", values="top3") * 100
-    if "best, up to 3 inherited" in w:
-        d = w["best, up to 6 inherited"] - w["best, up to 3 inherited"]; se = d.std(ddof=1) / np.sqrt(len(d))
-        log(f"6-inherited kit vs 3-inherited kit: {d.mean():+.2f} [{d.mean() - 1.96 * se:+.2f}, {d.mean() + 1.96 * se:+.2f}]")
+    names = {v: meta[k]["inherited"] for v, k in (("best overall", win), ("best, up to 3 inherited", win3), ("best, 4+ inherited", win4)) if k}
+    for a in w.columns:
+        for b in w.columns:
+            if a < b and a != "base" and b != "base":
+                d = w[a] - w[b]; se = d.std(ddof=1) / np.sqrt(len(d))
+                log(f"{a} ({names.get(a)} inh.) - {b} ({names.get(b)} inh.): {d.mean():+.2f} [{d.mean() - 1.96 * se:+.2f}, {d.mean() + 1.96 * se:+.2f}]")
 opt.save_team(out / "neo_inh6_team.json", team_with(meta[win]["skills"], final_stats))
 if win3:
     opt.save_team(out / "neo_inh3_team.json", team_with(meta[win3]["skills"], final_stats))
+if win4:
+    opt.save_team(out / "neo_inh4plus_team.json", team_with(meta[win4]["skills"], final_stats))
 log("FINAL Neo:", final_stats, "ESP", G.build_esp(meta[win]["skills"]), f"{meta[win]['inherited']} inherited", meta[win]["skills"])
 log("done", out)
