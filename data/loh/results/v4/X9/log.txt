@@ -1,0 +1,8 @@
+effects: {'900191': [(27, 1500), (28, 150)], '299201': [(27, 0), (28, 0)], '299202': [(27, 1500), (28, 0)]}
+base: 17500 races 104s
+top: 17500 races 214s
+top-null: 17500 races 330s
+top-speed: 17500 races 446s
+swap: 17500 races 559s
+swap-null: 17500 races 676s
+done /home/user/src/uma-race-lab/runs/20261128-164101-loh-v4-x9-neo-omg

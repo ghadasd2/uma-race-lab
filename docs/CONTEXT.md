@@ -406,6 +406,15 @@ mood −2 → +2 ≈ 65–74 → 86–93 %; ground/weather < 1.5 pp; Neo −5 pp
   1125, −0.03 at 1150 — no gain, but Neo HP-out 0.79 % vs 1.63 % for the current build on these seeds (current build
   itself is marginal here: ub 1.83 %, 34 % of batches > 3).
 
+- X9 (extra) OMG! (ﾟ∀ﾟ) The Final Sprint! ☆ (inherited 900191: +0.15 m/s and +0.015 lane speed for 7.2 s after
+  gaining 2+ places late; 200 SP) on Neo's X5 build (`data/loh/results/v4/X9/`; scripts `loh_v4_x9_neo_omg.py`,
+  `loh_v4_x9_analyze.py`; 17,500 races each, seeds 202M). Fires 91 % at 1654–1976 m (median ~1750). Clean effect on top
+  (vs no-effect twin): team +0.08 [0.04, 0.12], Neo +0.19, points +0.05; speed part alone +0.10, lane part −0.02 (ns) but
+  doubles position losses (Neo lower in 1.14 % vs 0.55 % of races; higher 4.17 % vs 6.27 %). Realistic swap for Moving
+  Past, and Beyond (the only legal slot, 3-inherited limit): OMG worth +0.08 there but Moving Past is worth +0.08 too
+  (replaced by nothing −0.08 [−0.13, −0.02]) → net +0.01 [−0.05, 0.07]. Neo HP-out rises (base 1.47 %, swap 1.65 %,
+  on top 1.93 %). Verdict: not worth it.
+
 ## 5. Open questions / leads
 - Kitasan RS + Mad Dash at 1200 stamina vs the final team (dropped early in v3 search). v4 A4: Kitasan has
   no drain set that meets the floor up to 1350 stamina.

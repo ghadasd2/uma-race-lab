@@ -1,0 +1,26 @@
+17500 paired races per variant (seeds 202M); Neo = X5 build, Kitasan/Ines = v4 champion
+                                                             comparison           team top-3            Neo top-3               points
+                           added on top: real vs no-effect twin (clean) +0.08 [+0.04, +0.12] +0.19 [+0.10, +0.29] +0.05 [+0.03, +0.07]
+                                        on top, speed part only vs twin +0.10 [+0.06, +0.13] +0.23 [+0.15, +0.31] +0.06 [+0.04, +0.08]
+                                  on top, lane part (real - speed only) -0.02 [-0.05, +0.02] -0.03 [-0.12, +0.06] -0.01 [-0.03, +0.02]
+                                                   added on top vs base +0.15 [-0.04, +0.34] +0.41 [+0.07, +0.74] +0.05 [-0.07, +0.17]
+                             swap for Moving Past: real vs twin (clean) +0.08 [+0.05, +0.12] +0.26 [+0.16, +0.36] +0.05 [+0.02, +0.07]
+           swap for Moving Past vs base (net, incl. losing Moving Past) +0.01 [-0.05, +0.07] +0.05 [-0.11, +0.21] +0.00 [-0.03, +0.04]
+Moving Past replaced by nothing vs base (= -value of Moving Past + RNG) -0.08 [-0.13, -0.02] -0.21 [-0.36, -0.05] -0.04 [-0.07, -0.01]
+
+levels: base 96.95 % (Neo 96.89), swap 96.96 % (Neo 96.94), swap-null 96.88 % (Neo 96.68), top 97.10 % (Neo 97.29), top-null 97.02 % (Neo 97.10), top-speed 97.12 % (Neo 97.33)
+top: fires 90.9 % of races at 1654 / 1740 / 1976 m (p10 / median / p90)
+swap: fires 90.8 % of races at 1661 / 1761 / 1982 m (p10 / median / p90)
+
+HP-out % (Kitasan / Ines / Neo) and Neo floor:
+  base: 1.25 / 1.03 / 1.47 (ub 1.66, ok)
+  top: 1.14 / 1.24 / 1.93 (ub 2.15, fail)
+  top-null: 1.15 / 1.24 / 1.74 (ub 1.94, fail)
+  top-speed: 1.14 / 1.24 / 1.97 (ub 2.18, fail)
+  swap: 1.25 / 1.03 / 1.65 (ub 1.85, marginal)
+  swap-null: 1.25 / 1.03 / 1.53 (ub 1.72, marginal)
+
+hurt vs help (Neo's place, real vs twin, same race until it fires):
+  top: Neo higher 4.17 %, lower 1.14 %, same 94.69 %; top-3 gained 0.30 %, lost 0.11 %; in races where it fired: higher 4.59 %, lower 1.25 %; finish time -0.020 [-0.021, -0.019] s
+  top-speed: Neo higher 6.27 %, lower 0.55 %, same 93.18 %; top-3 gained 0.25 %, lost 0.02 %; in races where it fired: higher 6.90 %, lower 0.60 %; finish time -0.035 [-0.036, -0.034] s
+  swap: Neo higher 4.29 %, lower 1.17 %, same 94.54 %; top-3 gained 0.35 %, lost 0.10 %; in races where it fired: higher 4.72 %, lower 1.29 %; finish time -0.020 [-0.021, -0.019] s

@@ -5,6 +5,10 @@ Each entry names the step from `docs/MASTER_PROMPT.md` it belongs to (v4 onward)
 
 ## v4 — new rules, weaker mocks, full re-run (track A done; engine 2 pending)
 
+### 2026-11-28 — X9 OMG! The Final Sprint! (inherited) on Neo
+- `scripts/loh_v4_x9_neo_omg.py 17500`, `loh_v4_x9_analyze.py` → `data/loh/results/v4/X9/`. +0.08 team top-3 on top
+  (clean), net +0.01 as a swap for Moving Past; its lane part adds no value and doubles position losses.
+
 ### 2026-11-28 — X8 Keep Going! stamina requirement on Neo
 - `scripts/loh_v4_x8_neo_keep_going.py 17500` → `data/loh/results/v4/X8/`. Neo needs 1100 stamina for Keep Going! on her
   current build; on top it is worth +0.48 team top-3, as a realistic swap ≈ 0.
