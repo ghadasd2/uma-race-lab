@@ -1,0 +1,19 @@
+base: 10000 races 64s
+held Moving Past, and Beyond -> null: 10000 races 150s
+held Into High Gear! -> null: 10000 races 242s
+held Condor's Fury -> null: 10000 races 328s
+add Red Shift/LP1211-M: 10000 races 393s
+add Red Shift/LP1211-M null: 10000 races 453s
+add Triumphant Pulse: 10000 races 512s
+add Triumphant Pulse null: 10000 races 573s
+add Barcarole of Blessings: 10000 races 629s
+add Barcarole of Blessings null: 10000 races 685s
+add OMG! (ﾟ∀ﾟ)  The Final Sprint! ☆: 10000 races 741s
+add OMG! (ﾟ∀ﾟ)  The Final Sprint! ☆ null: 10000 races 796s
+add Operation Cacao: 10000 races 851s
+add Operation Cacao null: 10000 races 906s
+add Bring on the Banquet!: 10000 races 959s
+add Bring on the Banquet! null: 10000 races 1011s
+add Angling and Scheming: 10000 races 1064s
+add Angling and Scheming null: 10000 races 1117s
+done /home/user/src/uma-race-lab/runs/20261128-170910-loh-v4-x10-neo-uniques

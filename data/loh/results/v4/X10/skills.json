@@ -1,0 +1,28 @@
+{
+ "held": [
+  "Moving Past, and Beyond",
+  "Into High Gear!",
+  "Condor's Fury"
+ ],
+ "new": [
+  "Red Shift/LP1211-M",
+  "Triumphant Pulse",
+  "Barcarole of Blessings",
+  "OMG! (ﾟ∀ﾟ)  The Final Sprint! ☆",
+  "Operation Cacao",
+  "Bring on the Banquet!",
+  "Angling and Scheming"
+ ],
+ "null": {
+  "Moving Past, and Beyond": "299300",
+  "Into High Gear!": "299301",
+  "Condor's Fury": "299302",
+  "Red Shift/LP1211-M": "299303",
+  "Triumphant Pulse": "299304",
+  "Barcarole of Blessings": "299305",
+  "OMG! (ﾟ∀ﾟ)  The Final Sprint! ☆": "299306",
+  "Operation Cacao": "299307",
+  "Bring on the Banquet!": "299308",
+  "Angling and Scheming": "299309"
+ }
+}
