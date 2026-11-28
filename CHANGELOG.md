@@ -5,6 +5,11 @@ Each entry names the step from `docs/MASTER_PROMPT.md` it belongs to (v4 onward)
 
 ## v4 — new rules, weaker mocks, full re-run (track A done; engine 2 pending)
 
+### 2026-11-28 — X11 Nimble Navigator and Red Shift mechanisms
+- `scripts/loh_v4_x11_nimble_redshift.py 17500 2500`, `loh_v4_x11_analyze.py` → `data/loh/results/v4/X11/`.
+- Nimble Navigator is worth +0.23 to hold (keep unless the position-risk rule applies); Red Shift +0.06 (drop: it
+  fires when Neo is already top-5 and mostly reshuffles the podium).
+
 ### 2026-11-28 — X10 inherited-unique limit 6 (what-if)
 - Part 1 `scripts/loh_v4_x10_neo_uniques.py 10000` + `loh_v4_x10_analyze.py`: clean value of every inherited unique on
   Neo. Part 2 `scripts/loh_v4_x10_neo_kit6.py`: kit search with up to 6 inherited. → `data/loh/results/v4/X10/`.

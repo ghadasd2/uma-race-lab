@@ -1,0 +1,39 @@
+part A: 17500 paired races per variant (seeds 206M); part B: 2500 dense-frame races (206.5M)
+                                             comparison           team top-3            Neo top-3               points  fires %  Neo higher %  Neo lower %  Neo HP-out %
+    Nimble Navigator, holding value (real vs no-effect) +0.23 [+0.18, +0.28] +0.77 [+0.62, +0.91] +0.14 [+0.10, +0.17]    51.65          5.88         1.06          1.51
+                                        accel part only +0.17 [+0.12, +0.21] +0.53 [+0.40, +0.65] +0.09 [+0.06, +0.12]    51.65          5.31         0.85          1.51
+                                         lane part only +0.06 [+0.02, +0.09] +0.21 [+0.11, +0.32] +0.03 [+0.01, +0.06]    51.65          1.29         0.86          1.37
+                 Red Shift added, Condor's Fury present +0.06 [+0.02, +0.09] +0.22 [+0.15, +0.30] +0.03 [+0.02, +0.05]    92.43          7.38         1.22          1.67
+                  Red Shift added, Condor's Fury absent +0.08 [+0.04, +0.11] +0.23 [+0.14, +0.32] +0.04 [+0.02, +0.06]    92.40          9.83         1.15          1.39
+Condor's Fury holding value (with Red Shift slot empty) +0.33 [+0.26, +0.39] +1.05 [+0.87, +1.23] +0.18 [+0.14, +0.21]    92.43         13.09         2.10          1.51
+
+part B, at the moment the skill fires (from the no-effect twin, i.e. the natural race):
+skill                                             Nimble Navigator Red Shift (Condor's present)  Red Shift (no Condor's)
+fires %                                                      52.32                        91.88                    91.88
+median position m                                      1651.797119                  1652.498901              1653.866699
+speed at fire m/s                                        22.352648                    22.730292                22.678829
+room to accelerate m/s (peak after - now)                   3.1933                     2.707425                 2.768898
+% fires with < 0.3 m/s room                              12.232416                     8.794079                 9.447105
+front-blocked at fire %                                   2.522936                     0.043535                 0.043535
+blocked s in window                                       0.122018                     0.014628                 0.012045
+changing lanes s in window                                4.739602                     4.882804                 4.793238
+Condor's active %                                        62.232416                    75.663909                      0.0
+Moving Past active %                                      38.83792                    40.226382                37.483674
+metres gained by window end                   +1.69 [+1.58, +1.80]         +1.07 [+1.02, +1.13]     +1.38 [+1.32, +1.43]
+metres gained +10 s                           +1.57 [+1.42, +1.71]         +1.00 [+0.92, +1.07]     +1.34 [+1.26, +1.42]
+speed gained at window end                 +0.082 [+0.057, +0.107]      +0.079 [+0.065, +0.094]  +0.201 [+0.185, +0.218]
+
+Nimble Navigator split by blocked-at-fire (part B, real vs twin):
+  front-blocked when it fires: 2.5 % of firings; metres gained +3.18 [+2.12, +4.23], room to accelerate 4.21 m/s, blocked 1.98 s of the window
+  not blocked: 97.5 % of firings; metres gained +1.65 [+1.54, +1.76], room to accelerate 3.17 m/s, blocked 0.07 s of the window
+  nn_accel: metres gained by window end +1.48 [+1.39, +1.57]
+  nn_lane: metres gained by window end +0.16 [+0.09, +0.23]
+
+Red Shift split by whether Condor's Fury is already active (rs vs rs_null):
+  Condor's active: 75.7 % of firings; metres gained +0.99 [+0.94, +1.05], room to accelerate 2.92 m/s
+  Condor's not active: 24.3 % of firings; metres gained +1.33 [+1.18, +1.47], room to accelerate 2.05 m/s
+
+where Neo's place changes land (real vs twin, part A):
+  Nimble Navigator: changes 6.94 % of races; within the podium 5.74 %, across the top-3 line 0.98 %; Neo top-3 when it fires 95.4 % vs not 96.7 %; Neo wins when it fires 37.7 % -> 42.4 %
+  Red Shift: changes 8.60 % of races; within the podium 8.34 %, across the top-3 line 0.25 %; Neo top-3 when it fires 96.9 % vs not 94.8 %; Neo wins when it fires 36.7 % -> 40.9 %
+  Red Shift (no Condor's): changes 10.99 % of races; within the podium 10.63 %, across the top-3 line 0.35 %; Neo top-3 when it fires 95.9 % vs not 93.2 %; Neo wins when it fires 30.6 % -> 36.7 %

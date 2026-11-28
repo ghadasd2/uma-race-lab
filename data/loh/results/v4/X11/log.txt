@@ -1,0 +1,17 @@
+part A base: 17500 races 105s
+part A nn_null: 17500 races 213s
+part A nn_accel: 17500 races 319s
+part A nn_lane: 17500 races 426s
+part A rs: 17500 races 529s
+part A rs_null: 17500 races 638s
+part A rs_noC: 17500 races 747s
+part A rs_noC_null: 17500 races 855s
+part B base: 2500 races 984s
+part B nn_null: 2500 races 1113s
+part B nn_accel: 2500 races 1240s
+part B nn_lane: 2500 races 1362s
+part B rs: 2500 races 1490s
+part B rs_null: 2500 races 1613s
+part B rs_noC: 2500 races 1741s
+part B rs_noC_null: 2500 races 1875s
+done /home/user/src/uma-race-lab/runs/20261128-184451-loh-v4-x11-nimble-redshift

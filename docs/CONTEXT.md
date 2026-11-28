@@ -428,6 +428,20 @@ mood −2 → +2 ≈ 65–74 → 86–93 %; ground/weather < 1.5 pp; Neo −5 pp
   the three best inherited uniques. The tied 2-inherited kit is a free no-Nimble-Navigator option:
   `data/loh/my_team_v4_neo_no_nn_alt.json`.
 
+- X11 (extra) why Nimble Navigator / Red Shift (`data/loh/results/v4/X11/`; scripts `loh_v4_x11_nimble_redshift.py`,
+  `loh_v4_x11_analyze.py`; Neo X5 build; clean twins; 17,500 outcome races + 2,500 dense-frame races per variant).
+  Nimble Navigator (held, 150 SP): holding value +0.23 [0.18, 0.28] team, Neo +0.77 (accel part +0.17, lane part
+  +0.06); fires 52 % at ~1652 m (start of the last spurt, someone within 2.5 m ahead), front-blocked at firing only
+  2.5 %, 3.2 m/s below her later spurt speed → +1.7 m by window end; changes lanes 4.7 s of the 7.2 s window; Neo
+  lower 1.06 % / higher 5.88 % of races (lane part alone 0.86 / 1.29 %). Verdict: worth keeping on value; dropping it is
+  only justified by the user's position-risk rule (its lane part), and the tied no-NN kit compensates elsewhere.
+  Red Shift/LP1211-M (inherited, 200 SP): add value +0.06 [0.02, 0.09] with Condor's Fury present, +0.08 without;
+  fires 92 % at ~1652 m when Neo is already top-5 in the final corner; +1.07 m (Condor's active: +0.99 m, not active
+  +1.33 m — overlapping accel windows waste some of it); 97 % of the place changes it causes are within the podium
+  (win rate 36.7 → 40.9 % when it fires) and only 0.25 % of races cross the top-3 line → a win-rate skill, not a
+  top-3 skill. Same effect as Condor's Fury (+0.33) at the same spot; Condor's fires when 4th-9th and passing, the
+  marginal races. Verdict: drop; the inherited slot is worth more as Condor's / Moving Past / Into High Gear!.
+
 ## 5. Open questions / leads
 - Kitasan RS + Mad Dash at 1200 stamina vs the final team (dropped early in v3 search). v4 A4: Kitasan has
   no drain set that meets the floor up to 1350 stamina.
