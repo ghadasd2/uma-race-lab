@@ -1,0 +1,22 @@
+base: 10000 races 50s
+null Introducing the Victor!: 10000 races 101s
+null Leap Ahead to the Future: 10000 races 152s
+null Red Shift/LP1211-M: 10000 races 202s
+null Operation Cacao: 10000 races 252s
+null Left-Handed ◎: 10000 races 301s
+null Standard Distance ○: 10000 races 351s
+null Spring Runner ○: 10000 races 402s
+null Ramp Up: 10000 races 452s
+null Medium Straightaways ◎: 10000 races 502s
+null Front Runner Straightaways ◎: 10000 races 552s
+null Front Runner Corners ○: 10000 races 602s
+null Dodging Danger: 10000 races 652s
+null Top Runner: 10000 races 701s
+null Slipstream: 10000 races 752s
+null Superb Gait: 10000 races 801s
+null Divine Speed: 10000 races 851s
+null Ignited Spirit WIT: 10000 races 901s
+null Wisdom of the Sun: 10000 races 952s
+null Solid Preparation: 10000 races 1003s
+null Hesitant Front Runners: 10000 races 1056s
+done /home/user/src/uma-race-lab/runs/20261212-202417-loh-v4-x12-kitasan-values

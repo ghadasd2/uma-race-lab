@@ -442,6 +442,17 @@ mood −2 → +2 ≈ 65–74 → 86–93 %; ground/weather < 1.5 pp; Neo −5 pp
   top-3 skill. Same effect as Condor's Fury (+0.33) at the same spot; Condor's fires when 4th-9th and passing, the
   marginal races. Verdict: drop; the inherited slot is worth more as Condor's / Moving Past / Into High Gear!.
 
+- X12 (extra) clean holding value of every New Year Kitasan skill (`data/loh/results/v4/X12/`; scripts
+  `loh_v4_x12_kitasan_values.py`, `loh_v4_x12_analyze.py`; 10,000 paired races each, seeds 207M; skill → no-effect
+  clone in place; team = fronts v4 champion + Neo X5). Team pp (pp per 100 SP): Solid Preparation +1.76 (0.63),
+  Introducing the Victor! +1.61 (0.67), Leap Ahead +1.02 (0.28), Top Runner +0.86 (0.24), Red Shift +0.79 (0.39),
+  Superb Gait +0.62, Divine Speed +0.58, Wisdom of the Sun +0.51, Operation Cacao +0.50, FR Straightaways ◎ +0.49,
+  FR Corners ○ +0.48 (0.37), Left-Handed ◎ +0.41, HFR +0.37, Dodging Danger +0.36, Medium Straightaways ◎ +0.32,
+  Slipstream +0.28, Spring Runner ○ +0.26, Ramp Up +0.14 (ns), Ignited Spirit WIT +0.10 (ns; Kitasan lower 21 % /
+  higher 18 % of races), Standard Distance ○ +0.08. Without Divine Speed (+1.5 % HP) Kitasan HP-out 2.32 %, without
+  Standard Distance ○ (+40 stamina) 1.88 % — both needed for the floor at 1200 stamina. Red Shift is worth far more on
+  Kitasan (+0.79) than on Neo (+0.05): she is usually leading in the final corner, so it protects a podium spot.
+
 ## 5. Open questions / leads
 - Kitasan RS + Mad Dash at 1200 stamina vs the final team (dropped early in v3 search). v4 A4: Kitasan has
   no drain set that meets the floor up to 1350 stamina.

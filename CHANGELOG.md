@@ -5,6 +5,10 @@ Each entry names the step from `docs/MASTER_PROMPT.md` it belongs to (v4 onward)
 
 ## v4 — new rules, weaker mocks, full re-run (track A done; engine 2 pending)
 
+### 2026-12-12 — X12 New Year Kitasan skill values (purchase priority)
+- `scripts/loh_v4_x12_kitasan_values.py 10000`, `loh_v4_x12_analyze.py` → `data/loh/results/v4/X12/`: clean holding value
+  of all 20 skills; Divine Speed and Standard Distance ○ keep her under the HP floor; Ignited Spirit WIT ≈ 0.
+
 ### 2026-11-28 — X11 Nimble Navigator and Red Shift mechanisms
 - `scripts/loh_v4_x11_nimble_redshift.py 17500 2500`, `loh_v4_x11_analyze.py` → `data/loh/results/v4/X11/`.
 - Nimble Navigator is worth +0.23 to hold (keep unless the position-risk rule applies); Red Shift +0.06 (drop: it
