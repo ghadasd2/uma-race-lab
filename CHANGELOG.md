@@ -5,6 +5,10 @@ Each entry names the step from `docs/MASTER_PROMPT.md` it belongs to (v4 onward)
 
 ## v4 — new rules, weaker mocks, full re-run (track A done; engine 2 pending)
 
+### 2026-12-17 — Stat-line logic PDF (no new simulations)
+- `scripts/make_stat_logic_pdf.py` → `docs/reports/stat_logic.pdf`: the 1200 rule and why speed takes the spare points,
+  from the v3 stats study, the v4 A5 rerun, the X5/X10 equal-cost stat moves and the engine formulas.
+
 ### 2026-12-12 — X12 New Year Kitasan skill values (purchase priority)
 - `scripts/loh_v4_x12_kitasan_values.py 10000`, `loh_v4_x12_analyze.py` → `data/loh/results/v4/X12/`: clean holding value
   of all 20 skills; Divine Speed and Standard Distance ○ keep her under the HP floor; Ignited Spirit WIT ≈ 0.
