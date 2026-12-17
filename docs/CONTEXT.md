@@ -453,6 +453,14 @@ mood −2 → +2 ≈ 65–74 → 86–93 %; ground/weather < 1.5 pp; Neo −5 pp
   Standard Distance ○ (+40 stamina) 1.88 % — both needed for the floor at 1200 stamina. Red Shift is worth far more on
   Kitasan (+0.79) than on Neo (+0.05): she is usually leading in the final corner, so it protects a podium spot.
 
+- X13 (extra) per-point stat values for New Year Kitasan at 1380/1200/1230/1175/1200 (`data/loh/results/v4/X13/`;
+  scripts `loh_v4_x13_kitasan_stat_values.py`, `loh_v4_x13_analyze.py`; 15,000 paired races per variant, seeds 208M;
+  one stat moved at a time). Team pp per stat point (per 100 cost): speed above 1200 0.0029 (0.14); power below 1200
+  0.0057 (0.57), above 0.0032 (0.16); wit below 0.0049 (0.49), above 0.0024 (0.12, CI spans 0); guts below 0.0047
+  (0.47), above −0.0014 (≈ 0); stamina above her need (1200→1250) 0.0004 (0.02); speed below 1200 derived from the
+  engine ≈ 0.0060 (0.60). User hypothetical (1050 stamina = full survival): the 150 stamina points to 1200 (150 cost)
+  would be worth +0.21 as speed (+75), +0.24 as power, +0.30 as guts to 1200 then speed.
+
 ## 5. Open questions / leads
 - Kitasan RS + Mad Dash at 1200 stamina vs the final team (dropped early in v3 search). v4 A4: Kitasan has
   no drain set that meets the floor up to 1350 stamina.

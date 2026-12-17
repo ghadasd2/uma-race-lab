@@ -5,6 +5,10 @@ Each entry names the step from `docs/MASTER_PROMPT.md` it belongs to (v4 onward)
 
 ## v4 — new rules, weaker mocks, full re-run (track A done; engine 2 pending)
 
+### 2026-12-17 — X13 Kitasan per-point stat values
+- `scripts/loh_v4_x13_kitasan_stat_values.py 15000`, `loh_v4_x13_analyze.py` → `data/loh/results/v4/X13/`: value of one
+  stat point below / above 1200; stamina above need ≈ 0; 150 surplus stamina ≈ 0.2–0.3 pp team top-3 elsewhere.
+
 ### 2026-12-17 — Stat-line logic PDF (no new simulations)
 - `scripts/make_stat_logic_pdf.py` → `docs/reports/stat_logic.pdf`: the 1200 rule and why speed takes the spare points,
   from the v3 stats study, the v4 A5 rerun, the X5/X10 equal-cost stat moves and the engine formulas.
